@@ -273,6 +273,20 @@ Les 15 problèmes rencontrés, avec leur cause, sont détaillés dans la partie 
 - **Mémoire des réponses** : elle reconnaît seulement une question écrite exactement pareil, et elle est vidée quand on relance l'application.
 - Les documents ont été consultés en **novembre 2026** : les démarches et les tarifs peuvent changer.
 
+## 👥 Répartition du travail
+
+Nous n'avons pas découpé le projet en parties séparées : nous avons travaillé **en binôme** sur l'ensemble du projet.
+
+- Les **choix techniques** (outils, taille des chunks, modèle, règles du prompt) ont été **discutés ensemble**, étape par étape.
+- Les **résultats** de chaque étape ont été **testés et comparés ensemble** avant de passer à la suivante.
+- Nous avons préparé ensemble l'évaluation, le rapport et la présentation.
+
+Ainsi, chacun de nous connaît toutes les étapes du projet.
+
+| Membre | Participation |
+|---|---|
+| Emna Jazzar | Toutes les étapes, en binôme |
+| Amine Gdaiem | Toutes les étapes, en binôme |
 ---
 
 ## 🔒 Sources et données personnelles
